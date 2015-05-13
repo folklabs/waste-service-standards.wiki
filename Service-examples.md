@@ -110,5 +110,5 @@ Service request for a specific date (only available for those people on bagged r
 #### Refuse Collection Wheelie Bin
 Fortnightly on a given day
 
-### Garden Waste Wheelie Bin
+#### Garden Waste Wheelie Bin
 Fortnightly on a given day
